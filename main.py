@@ -1,12 +1,13 @@
-"""Mom Brings the Minutes — a one-line prediction for 2030.
+"""Happy Three Nights Straight — a one-line prediction for 2030.
 
+The doorbell watches your mood; the landlord prices it as rent.
 Prints the entry and writes it to entry.txt in the first writable
 candidate location. Standard library only; always exits 0.
 """
 
 import os
 
-TEXT = "In 2030, Mom will bring an AI summary of last Sunday's dinner, and Dad will spend dessert disputing that he agreed to fix the sink."
+TEXT = "In 2030, your landlord will raise your rent because your doorbell reported you coming home happy three nights straight: a lifestyle upgrade."
 
 
 def candidate_paths():

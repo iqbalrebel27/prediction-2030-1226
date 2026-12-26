@@ -1,14 +1,14 @@
-# Mom Brings the Minutes
+# Happy Three Nights Straight
 
 [![Bounty](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 [![Rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/iqbalrebel27/prediction-2030-1226/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 [![Reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/iqbalrebel27/prediction-2030-1226/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
-> In 2030, Mom will bring an AI summary of last Sunday's dinner, and Dad will spend dessert disputing that he agreed to fix the sink.
+> In 2030, your landlord will raise your rent because your doorbell reported you coming home happy three nights straight: a lifestyle upgrade.
 
 ## Why this scene
 
-The future rarely arrives as a flying car; it arrives as paperwork. By 2030, AI meeting summaries are already ordinary at work, so the eerily plausible step is Mom importing that habit to Sunday dinner — minutes, action items, and all. The joke lands on Dad, who does not dispute the technology, only the record: he never agreed to fix the sink. Dessert becomes an appeals hearing over a chore, which is exactly how families will use perfect recall — not to settle arguments, but to give them evidence.
+By 2030 the surveillance doorbell already knows your face, your gait, and now your mood — and dynamic pricing is hungry for exactly that signal. Coming home happy three nights straight reads to the system as prosperity, so the landlord raises the rent and calls it a lifestyle upgrade. The punch is that joy itself becomes evidence you can pay more.
 
 ## Run
 
